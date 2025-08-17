@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>BugBusters</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CDN Bootstrap básico (opcional) -->
+  <link rel="stylesheet" href=@{/css/menu.css}>
+</head>
+
+<body class="bg-light">
+	<div th:fragment="navbar" class="menu">
+			<div class="sidenav">
+					
+					<button class="dropdown-btn">
+	                    Empregado &#x25BC;
+					</button>
+					<div class="dropdown-container">
+						<!-- links para cadastrar -->
+	                    <a th:href="@{/empregados/form}">Cadastrar</a> 
+						
+						<!-- links para listar -->
+	                    <a	th:href="@{/empregados/listar}">Listar</a>
+					</div>
+			</div>
+		<script src="/js/menu.js"></script>
+	</div>
+	
+				
+</body>
+</html>
